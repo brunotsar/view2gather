@@ -1,7 +1,3 @@
-<file_path>
-view2gather-main/README.md
-</file_path>
-
 # View2Gather
 
 O View2Gather é um aplicativo baseado em JavaFX projetado para videochamadas e compartilhamento de mídia. Ele oferece uma interface interativa e fácil de usar para comunicação sem interrupções.
