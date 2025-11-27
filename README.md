@@ -1,10 +1,9 @@
 # View2Gather
 
-O View2Gather é um aplicativo baseado em JavaFX projetado para videochamadas e compartilhamento de mídia. Ele oferece uma interface interativa e fácil de usar para comunicação sem interrupções.
+O View2Gather é um aplicativo baseado em JavaFX projetado para compartilhamento de mídia. A principio só está funcionando a parte de carregar vídeos ainda não foi implementado as salas para que pessoas possam assistir juntas.
 
 ## Funcionalidades
 
-- **Videochamada**: Comunicação por vídeo em tempo real.
 - **Compartilhamento de Mídia**: Compartilhe e visualize arquivos de mídia durante os chats.
 - **Interface Personalizável**: Design moderno e intuitivo com JavaFX.
 
